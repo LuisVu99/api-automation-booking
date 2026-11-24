@@ -1,91 +1,91 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "Role: Admin
-Method: POST
-URL: /booking","178","Create a booking without optional additionalneeds","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking/999999999","179","Reject lookup of a non-existent booking","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking","316","Get all booking IDs","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking","303","Return booking IDs as a JSON array","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Admin
-Method: PUT
-URL: /booking/{bookingid}","182","Replace a booking","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Admin
-Method: POST
-URL: /booking","176","Create booking for deletion","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking?firstname=API","189","Filter booking IDs by firstname","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking?lastname=Tester","288","Filter booking IDs by lastname","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking/{bookingid}","198","Reject lookup of deleted booking","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking/{bookingid}","190","Return JSON when Accept is application/json","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking","286","Return numeric booking IDs in every item","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Admin
-Method: PUT
-URL: /booking/{bookingid}","177","Reject full update without firstname","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Admin
-Method: POST
-URL: /booking","179","Create booking for partial update","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking/invalid-id","179","Reject lookup of an invalid booking ID","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking/{bookingid}","194","Get a booking by ID","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Admin
 Method: PATCH
-URL: /booking/{bookingid}","178","Update only firstname and preserve other fields","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+URL: /booking/{bookingid}","87","Update selected booking fields","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
 "Role: Admin
 Method: POST
-URL: /booking","187","Create booking for retrieval","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+URL: /booking","112","Create booking for full update","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking","108","Return booking IDs within the timeout","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Admin
+Method: POST
+URL: /booking","130","Create booking for partial update","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Admin
+Method: POST
+URL: /booking","80","Create a booking without optional additionalneeds","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Admin
+Method: POST
+URL: /booking","79","Return JSON for the default Accept header","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Admin
+Method: POST
+URL: /booking","105","Create booking for retrieval","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Admin
+Method: PUT
+URL: /booking/{bookingid}","82","Reject full update without firstname","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking/invalid-id","75","Reject lookup of an invalid booking ID","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking?firstname=API","88","Filter booking IDs by firstname","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking","147","Return booking IDs as a JSON array","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking/{bookingid}","88","Return JSON when Accept is application/json","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking/{bookingid}","76","Return XML when Accept is application/xml","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking/999999999","89","Reject lookup of a non-existent booking","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: PATCH
+URL: /booking/{bookingid}","85","Reject partial update with missing authorization","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Admin
+Method: POST
+URL: /booking","127","Create booking for deletion","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking?lastname=Tester","75","Filter booking IDs by lastname","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking/{bookingid}","86","Return all fields for an existing booking","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
 "Role: Admin
 Method: DELETE
-URL: /booking/{bookingid}","195","Delete an existing booking","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Admin
-Method: POST
-URL: /booking","189","Create booking for full update","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Admin
-Method: POST
-URL: /booking","180","Return JSON for the default Accept header","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: PUT
-URL: /booking/{bookingid}","179","Reject full update with missing authorization","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+URL: /booking/{bookingid}","106","Delete an existing booking","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
 "Role: Guest
 Method: GET
-URL: /booking/<script>","186","Reject lookup with a non-numeric booking ID","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+URL: /booking","176","Get all booking IDs","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
 "Role: Guest
-Method: PATCH
-URL: /booking/{bookingid}","186","Reject partial update with missing authorization","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+Method: POST
+URL: /auth","125","Create an authentication token","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking","141","Return numeric booking IDs in every item","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Admin
+Method: PUT
+URL: /booking/{bookingid}","69","Replace a booking","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Admin
+Method: POST
+URL: /booking","86","Return booking ID and created booking object","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking/{bookingid}","77","Get a booking by ID","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
 "Role: Admin
 Method: PATCH
-URL: /booking/{bookingid}","188","Update selected booking fields","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+URL: /booking/{bookingid}","80","Update only firstname and preserve other fields","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
+"Role: Guest
+Method: GET
+URL: /booking/<script>","75","Reject lookup with a non-numeric booking ID","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
 "Role: Guest
 Method: DELETE
-URL: /booking/1","179","Reject delete without authorization","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: POST
-URL: /auth","197","Create an authentication token","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+URL: /booking/1","82","Reject delete without authorization","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
 "Role: Guest
 Method: GET
-URL: /booking/{bookingid}","178","Return all fields for an existing booking","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+URL: /booking/{bookingid}","102","Reject lookup of deleted booking","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
 "Role: Guest
-Method: GET
-URL: /booking","350","Return booking IDs within the timeout","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Guest
-Method: GET
-URL: /booking/{bookingid}","177","Return XML when Accept is application/xml","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
-"Role: Admin
-Method: POST
-URL: /booking","177","Return booking ID and created booking object","tests","2026-11-17","passed","2026-11-17","","test_users_ddt","",""
+Method: PUT
+URL: /booking/{bookingid}","73","Reject full update with missing authorization","tests","2026-11-24","passed","2026-11-24","","test_users_ddt","",""
